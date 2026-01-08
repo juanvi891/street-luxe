@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Street Luxe | Moda Urbana</title>
+
+  <!-- ICONOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Helvetica Neue',Arial,sans-serif;
+    }
+
+    body{
+      background:#000;
+      color:#fff;
+    }
+
+    /* HEADER */
+    header{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      background:#000;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      border-bottom:1px solid #222;
+    }
+
+    header h1{
+      font-size:22px;
+      letter-spacing:4px;
+      font-weight:900;
+    }
+
+    nav a{
+      color:#fff;
+      margin-left:25px;
+      text-decoration:none;
+      font-size:14px;
+      text-transform:uppercase;
+    }
+
+    nav a:hover{
+      color:#e10600;
+      border-bottom:2px solid #e10600;
+      padding-bottom:5px;
+    }
+
+    /* HERO */
+    .hero{
+      min-height:90vh;
+      background:url('https://images.unsplash.com/photo-1521334884684-d80222895322') center/cover no-repeat;
+      display:flex;
+      align-items:flex-end;
+      padding:60px;
+    }
+
+    .hero-content{
+      max-width:520px;
+    }
+
+    .hero h2{
+      font-size:52px;
+      font-weight:900;
+      text-transform:uppercase;
+      margin-bottom:15px;
+    }
+
+    .hero p{
+      font-size:18px;
+      margin-bottom:25px;
+      line-height:1.4;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#e10600;
+      color:#fff;
+      padding:14px 32px;
+      font-weight:900;
+      text-decoration:none;
+      text-transform:uppercase;
+      letter-spacing:1px;
+      border-radius:3px;
+    }
+
+    .btn:hover{
+      background:#ff1e1e;
+    }
+
+    section{
+      padding:80px 40px;
+      max-width:1400px;
+      margin:auto;
+    }
+
+    section h2{
+      font-size:32px;
+      margin-bottom:40px;
+      font-weight:900;
+      text-transform:uppercase;
+    }
+
+    /* PRODUCTOS */
+    .products{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:40px;
+    }
+
+    .card{
+      position:relative;
+      overflow:hidden;
+    }
+
+    .card img{
+      width:100%;
+      height:420px;
+      object-fit:cover;
+      transition:0.4s;
+    }
+
+    .card:hover img{
+      transform:scale(1.05);
+    }
+
+    .card-info{
+      position:absolute;
+      bottom:0;
+      left:0;
+      right:0;
+      background:linear-gradient(transparent,rgba(0,0,0,0.95));
+      padding:20px;
+    }
+
+    .badge{
+      background:#e10600;
+      font-size:11px;
+      font-weight:900;
+      padding:4px 8px;
+      display:inline-block;
+      margin-bottom:8px;
+    }
+
+    .card-info h3{
+      font-size:18px;
+      margin-bottom:5px;
+    }
+
+    .card-info p{
+      font-size:15px;
+      margin-bottom:6px;
+    }
+
+    .sizes{
+      font-size:12px;
+      color:#ccc;
+      margin-bottom:10px;
+    }
+
+    /* BANNER */
+    .banner{
+      height:60vh;
+      background:url('https://images.unsplash.com/photo-1600185365483-26d7a4cc7519') center/cover no-repeat;
+      display:flex;
+      align-items:center;
+      padding:60px;
+    }
+
+    .banner h2{
+      font-size:48px;
+      font-weight:900;
+      text-transform:uppercase;
+    }
+
+    /* TRUST */
+    .trust{
+      background:#111;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:20px;
+      text-align:center;
+    }
+
+    .trust div{
+      padding:30px;
+      font-size:14px;
+    }
+
+    /* CONTACTO */
+    .contact{
+      background:#111;
+      text-align:center;
+    }
+
+    footer{
+      padding:40px;
+      text-align:center;
+      border-top:1px solid #222;
+      color:#777;
+    }
+
+    /* WHATSAPP */
+    .whatsapp-float{
+      position:fixed;
+      bottom:25px;
+      right:25px;
+      width:60px;
+      height:60px;
+      background:#25D366;
+      color:#fff;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:28px;
+      z-index:3000;
+      text-decoration:none;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>STREET LUXE</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#hombres">Hombres</a>
+    <a href="#mujeres">Mujeres</a>
+    <a href="#accesorios">Accesorios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section id="inicio" class="hero">
+  <div class="hero-content">
+    <h2>No sigas modas<br>impón estilo</h2>
+    <p>Ropa urbana agresiva. Calle real. Compra directa por WhatsApp.</p>
+    <a class="btn" target="_blank"
+       href="https://wa.me/573000000000?text=Hola%20quiero%20comprar%20ropa%20Street%20Luxe">
+       Comprar por WhatsApp
+    </a>
+  </div>
+</section>
+
+<section id="hombres">
+  <h2>Hombres</h2>
+  <div class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+      <div class="card-info">
+        <span class="badge">Nuevo</span>
+        <h3>Camiseta Oversize</h3>
+        <p>$79.900</p>
+        <div class="sizes">S · M · L · XL</div>
+        <a class="btn" target="_blank"
+           href="https://wa.me/573000000000?text=Quiero%20la%20camiseta%20oversize">
+           Comprar
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="mujeres">
+  <h2>Mujeres</h2>
+  <div class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+      <div class="card-info">
+        <span class="badge">Top</span>
+        <h3>Hoodie Street</h3>
+        <p>$129.900</p>
+        <div class="sizes">S · M · L · XL</div>
+        <a class="btn" target="_blank"
+           href="https://wa.me/573000000000?text=Quiero%20el%20hoodie">
+           Comprar
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="accesorios">
+  <h2>Accesorios</h2>
+  <div class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1593032465175-481ac7f40198">
+      <div class="card-info">
+        <span class="badge">Street</span>
+        <h3>Gorra Street Luxe</h3>
+        <p>$59.900</p>
+        <div class="sizes">Talla única</div>
+        <a class="btn" target="_blank"
+           href="https://wa.me/573000000000?text=Quiero%20la%20gorra">
+           Comprar
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="banner">
+  <h2>Street Luxe<br>Original Style</h2>
+</section>
+
+<section class="trust">
+  <div>🚚 Envíos a toda Colombia</div>
+  <div>💳 Pago contra entrega</div>
+  <div>🔥 Moda urbana real</div>
+  <div>📲 Compra por WhatsApp</div>
+</section>
+
+<section id="contacto" class="contact">
+  <h2>Contacto</h2>
+  <p>📍 Cali, Valle del Cauca</p>
+  <p>📲 WhatsApp: 300 000 0000</p>
+</section>
+
+<footer>
+  © 2026 STREET LUXE · CALI COLOMBIA
+</footer>
+
+<a class="whatsapp-float" target="_blank"
+   href="https://wa.me/573000000000">
+   <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
